@@ -1,0 +1,12 @@
+# Core analysis stack (versions actually used for the results in this repo)
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+plotly==7.2.0
+
+# Notebooks (executed top to bottom, outputs saved)
+jupyter==1.1.1
+nbconvert==7.17.2
+ipykernel==7.4.0

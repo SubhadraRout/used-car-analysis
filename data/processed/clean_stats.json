@@ -1,0 +1,43 @@
+{
+  "raw_rows": 8128,
+  "raw_cols": 13,
+  "raw_columns": [
+    "name",
+    "year",
+    "selling_price",
+    "km_driven",
+    "fuel",
+    "seller_type",
+    "transmission",
+    "owner",
+    "mileage",
+    "engine",
+    "max_power",
+    "torque",
+    "seats"
+  ],
+  "duplicates_removed": 1202,
+  "rows_after_dedup": 6926,
+  "missing_before_fill": {
+    "mileage_kmpl": 208,
+    "engine_cc": 208,
+    "max_power_bhp": 206,
+    "seats": 208
+  },
+  "seat_mode_filled": 5.0,
+  "medians_filled": {
+    "mileage_kmpl": 19.44,
+    "engine_cc": 1248.0,
+    "max_power_bhp": 81.83
+  },
+  "rows_imputed": 830,
+  "brands": 32,
+  "km_cutoff_999": 427049,
+  "rows_dropped_km_outlier": 7,
+  "clean_rows": 6919,
+  "clean_cols": 18,
+  "dataset_max_year": 2020,
+  "dataset_min_year": 1983,
+  "luxury_rows": 109,
+  "rows_changed": 1209
+}

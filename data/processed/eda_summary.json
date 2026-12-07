@@ -1,0 +1,112 @@
+{
+  "rows": 6919,
+  "avg_price_lakh": 5.17,
+  "median_price_lakh": 4.0,
+  "max_price_lakh": 100.0,
+  "avg_car_age": 6.58,
+  "avg_km_driven": 73152,
+  "automatic_share": 8.4,
+  "diesel_share": 54.2,
+  "petrol_share": 44.4,
+  "brands": 32,
+  "luxury_share": 1.58,
+  "segment_counts": {
+    "Mid": 3558,
+    "Budget": 2460,
+    "Premium": 792,
+    "Luxury": 109
+  },
+  "age_group": {
+    "0-3": {
+      "listings": 1826,
+      "avg_price": 8.24
+    },
+    "10+": {
+      "listings": 1044,
+      "avg_price": 1.73
+    },
+    "4-6": {
+      "listings": 1955,
+      "avg_price": 5.89
+    },
+    "7-10": {
+      "listings": 2094,
+      "avg_price": 3.55
+    }
+  },
+  "fuel": {
+    "Cng": {
+      "listings": 56,
+      "avg_price": 3.0,
+      "median_price": 3.2
+    },
+    "Diesel": {
+      "listings": 3751,
+      "avg_price": 6.4,
+      "median_price": 5.2
+    },
+    "Lpg": {
+      "listings": 38,
+      "avg_price": 2.0,
+      "median_price": 1.96
+    },
+    "Petrol": {
+      "listings": 3074,
+      "avg_price": 3.76,
+      "median_price": 3.1
+    }
+  },
+  "top_brands": {
+    "Maruti": {
+      "listings": 2163,
+      "avg_price": 3.88
+    },
+    "Hyundai": {
+      "listings": 1266,
+      "avg_price": 4.51
+    },
+    "Mahindra": {
+      "listings": 721,
+      "avg_price": 6.17
+    },
+    "Tata": {
+      "listings": 647,
+      "avg_price": 3.44
+    },
+    "Honda": {
+      "listings": 362,
+      "avg_price": 5.74
+    },
+    "Ford": {
+      "listings": 361,
+      "avg_price": 5.04
+    },
+    "Toyota": {
+      "listings": 355,
+      "avg_price": 8.91
+    },
+    "Chevrolet": {
+      "listings": 216,
+      "avg_price": 2.68
+    },
+    "Renault": {
+      "listings": 206,
+      "avg_price": 4.5
+    },
+    "Volkswagen": {
+      "listings": 174,
+      "avg_price": 4.9
+    }
+  },
+  "corr_price": {
+    "car_age": -0.43,
+    "km_driven": -0.2,
+    "engine_cc": 0.45,
+    "max_power_bhp": 0.69,
+    "mileage_kmpl": -0.11,
+    "seats": 0.16
+  },
+  "automatic_avg_price": 13.1,
+  "manual_avg_price": 4.44,
+  "first_owner_share": 61.3
+}

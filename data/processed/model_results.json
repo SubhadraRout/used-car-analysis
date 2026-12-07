@@ -1,0 +1,81 @@
+{
+  "train_rows": 5535,
+  "test_rows": 1384,
+  "random_state": 42,
+  "target": "np.log1p(selling_price)",
+  "numeric_features": [
+    "car_age",
+    "km_driven",
+    "mileage_kmpl",
+    "engine_cc",
+    "max_power_bhp",
+    "seats"
+  ],
+  "categorical_features": [
+    "brand",
+    "fuel",
+    "seller_type",
+    "transmission",
+    "owner"
+  ],
+  "models": {
+    "Linear Regression": {
+      "r2_log": 0.8751,
+      "r2_price": 0.79,
+      "mae_lakh": 1.075,
+      "rmse_lakh": 2.416,
+      "mape_pct": 21.8
+    },
+    "Random Forest": {
+      "r2_log": 0.9171,
+      "r2_price": 0.9214,
+      "mae_lakh": 0.762,
+      "rmse_lakh": 1.478,
+      "mape_pct": 16.74
+    }
+  },
+  "rf_top_features": [
+    {
+      "feature": "car_age",
+      "importance": 0.5087
+    },
+    {
+      "feature": "max_power_bhp",
+      "importance": 0.3401
+    },
+    {
+      "feature": "engine_cc",
+      "importance": 0.0479
+    },
+    {
+      "feature": "km_driven",
+      "importance": 0.0244
+    },
+    {
+      "feature": "mileage_kmpl",
+      "importance": 0.0217
+    }
+  ],
+  "rf_top_features_grouped": [
+    {
+      "feature": "car_age",
+      "importance": 0.5087
+    },
+    {
+      "feature": "max_power_bhp",
+      "importance": 0.3401
+    },
+    {
+      "feature": "engine_cc",
+      "importance": 0.0479
+    },
+    {
+      "feature": "brand",
+      "importance": 0.0333
+    },
+    {
+      "feature": "km_driven",
+      "importance": 0.0244
+    }
+  ]
+}
