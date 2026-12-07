@@ -366,8 +366,6 @@ python -m http.server 8000
 B.Tech, Computer Science and Engineering — Silicon University, Bhubaneswar
 
 - Email: tosubhadra24@gmail.com
-- LinkedIn: https://www.linkedin.com/in/subhadra-r-24m2006/
-- GitHub: https://github.com/SubhadraRout
-- LeetCode: https://leetcode.com/u/Subhadra24/
+
 
 Dataset: CarDekho "Car details v3" (Kaggle: `nehalbirla/vehicle-dataset-from-cardekho`).
